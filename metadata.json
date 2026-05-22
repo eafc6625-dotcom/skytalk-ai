@@ -1,0 +1,6 @@
+{
+  "name": "SkyTalk AI",
+  "description": "High-fidelity interactive air traffic control communications trainer and cocktip electronics simulator featuring speech synthesis, readback analysis, METAR decoding, and flight tracking systems.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
