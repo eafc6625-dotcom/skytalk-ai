@@ -1,4 +1,3 @@
-import { onRequest } from 'firebase-functions/v2/https';
 import express from 'express';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
@@ -298,8 +297,4 @@ async function startServer() {
   });
 }
 
-if (!process.env.FUNCTION_TARGET && !process.env.FIREBASE_CONFIG) {
-  startServer();
-}
-
-export const api = onRequest(app);
+startServer();
